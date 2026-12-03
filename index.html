@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercado da Bola | Transferências</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">
+        ⚽ MERCADO<span class="highlight">DA BOLA</span>
+    </div>
+    <div class="header-info">TEMPORADA 2027</div>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <span class="tag">CENTRAL DE TRANSFERÊNCIAS</span>
+        <h1>O mercado da bola,<br>
+        <span>em um só lugar.</span></h1>
+        <p>Acompanhe especulações, negociações e contratações do futebol brasileiro.</p>
+    </section>
+
+    <section class="summary">
+        <div class="summary-card">
+            <span>MONITORADAS</span>
+            <strong id="total">06</strong>
+        </div>
+        <div class="summary-card">
+            <span>EM NEGOCIAÇÃO</span>
+            <strong id="negociacoes">02</strong>
+        </div>
+        <div class="summary-card">
+            <span>OFICIALIZADAS</span>
+            <strong id="oficiais">02</strong>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-title">
+            <span class="tag">ACOMPANHAMENTO</span>
+            <h2>Escolha seu clube</h2>
+        </div>
+        <div class="clubs" id="clubs"></div>
+    </section>
+
+    <section class="section">
+        <div class="section-title">
+            <span class="tag">TEMPO REAL</span>
+            <h2>Últimas movimentações</h2>
+        </div>
+
+        <input type="text" id="search"
+        placeholder="Buscar jogador ou clube...">
+
+        <div class="filters">
+            <button class="active" data-filter="Todos">Todas</button>
+            <button data-filter="Especulação">Especulações</button>
+            <button data-filter="Em negociação">Em negociação</button>
+            <button data-filter="Oficial">Oficiais</button>
+        </div>
+
+        <div id="transfers" class="transfers"></div>
+    </section>
+
+</main>
+
+<footer>
+    MERCADO DA BOLA © 2026
+    <p>Informações e movimentações do futebol brasileiro.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
